@@ -1,0 +1,26 @@
+// Q1
+// let number = [1.2,3]
+// // Q2
+// let fruits = ["banana" , "mango"]
+// fruits.push("apple")
+// Q3
+// let fruit:string[] = ["banana" , "mango" , "apple"]
+// function ToUpercase (fruit:string[]){
+//     let Upperfruit:string[]= []
+//     for (const e of fruit) {
+//         Upperfruit.push( e.toUpperCase())
+//     }
+//     return console.log(Upperfruit);
+// } 
+// ToUpercase(fruit)
+// // Q4 
+// let tuple = ["Usman" , 25 , true]
+// console.log(tuple)
+// Q5
+var tuple = ["Usman", 25, true];
+function intoString(tupl) {
+    var a;
+    a = tupl.map(function (e) { return e.toString(); });
+    return a;
+}
+console.log(intoString(tuple));
